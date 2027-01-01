@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: trainwithshubham/wanderlust-backend-beta:v2.1
+          image: ruchikaa1289/wanderlust-backend-beta:v2.1
           ports:
             - containerPort: 8080
 ---
