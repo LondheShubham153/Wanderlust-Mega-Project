@@ -19,7 +19,7 @@ pipeline {
         stage('Git: Code Checkout') {
             steps {
                 script{
-                    code_checkout("https://github.com/LondheShubham153/Wanderlust-Mega-Project.git","main")
+                    code_checkout("https://github.com/Ruchika-Charde/Wanderlust-Jenkins-Project.git","Ruchika-Charde-patch-1")
                 }
             }
         }
